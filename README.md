@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="center">U4drx.</h2>
+<h2 data-importer="text" align="center">Pomderr / U4drx.</h2>
 
 ###
 
